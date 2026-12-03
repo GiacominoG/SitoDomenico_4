@@ -31,6 +31,7 @@
     .contenitore-img  {
       flex: none;
       height: 100%;
+      padding: 2rem;
     }
 
      .contenitore-img img {
@@ -70,21 +71,36 @@
       text-decoration: auto;
     }
 
+    @media screen and (max-width: 700px) {
+      
+      .contenitore-testo{
+        padding: 0;
+      }
+
+      .anchor3{
+        margin-right: 0;
+        background-color: white;
+      }
+    }
+
   </style>
 </head>
 <body>
 
 <main class="contenitore-main">
 
-<div class="contenitore-img">
-  <img src="./media/miniature_pdf/Hotel S. Simon.png" alt="Locandina_ Hotel S. Simon">
-</div>
+<!-- <div class="contenitore-img"> -->
+<!-- </div> -->
 
 <div class="contenitore-testo">
 
 <a class="anchor3" style="color:#0000EE !important;text-decoration: underline;" href="materiali_SCRITTI1.html">&#x2715;chiudi</a>
 
-<p style="font-size: small; margin-bottom: 0;"><em>Testo riportato sulla locandina per l'esposizione dell'installazione "Hotel S. Simon", presso la Galleria Vanna Casati, Bergamo<br>1984, Bergamo</em></p>
+<div class="contenitore-img">
+<a href="Scritti_Hotel_S.Simon-img.html"><img src="./media/miniature_pdf/Hotel S. Simon.png" alt="Locandina_ Hotel S. Simon"></a>
+</div>
+
+<p style="font-size: small; margin-bottom: 0;"><em>Locandina per l'installazione "Hotel S. Simon", presso la Galleria Vanna Casati, Bergamo<br>1984, Bergamo</em></p>
 
 <p style="text-align: center; margin-top:.8rem; margin-bottom:.8rem;"> * * * </p>
 
