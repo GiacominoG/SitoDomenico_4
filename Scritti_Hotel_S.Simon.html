@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+  <title>Hotel Saint Simon</title>
+  <!-- <link rel="stylesheet" href="./css/styles.css" type="text/css" /> -->
+  <style>
+    /* 1. Sfondo per tutta la pagina (crea il colore delle bande laterali) */
+    body {
+      background-color: silver;/* Colore delle bande laterali (es. azzurrino: #e0e7ff) */
+      margin: 0;                 /* Rimuove i margini predefiniti del browser */
+      font-family: sans-serif;
+    }
+    /* 1. Wrapper per ancorargli l'anchor in position absolute */
+    .wrapper-esterno {
+      position: relative;
+    }
+
+    /* 2. Colonna centrale che contiene tutto */
+    .contenitore-main {
+      display: flex;
+      gap: 1rem;
+      background-color: #ffffff; /* Sfondo bianco dietro al testo */
+      max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */
+      height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */
+      width: 100%;
+      padding: .8rem; /* spazio interno su tutti i lati */
+      box-sizing: border-box; /* include padding e bordi nella larghezza/altezza */      
+
+    .contenitore-img  {
+      flex: none;
+      height: 100%;
+    }
+
+     .contenitore-img img {
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    
+    .contenitore-testo {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      /*justify-content: center;*/
+      overflow: auto; /* Permette lo scroll solo sul testo se è molto lungo */
+      overflow-wrap: anywhere; /* o break-word */
+      /*background-color: #ffffff; /* Sfondo bianco dietro al testo */
+      /*max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */      
+      padding: 0 1.8rem;  /* Spazio interno tra il testo e il bordo del contenitore */*/
+      /*min-height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */*/
+      /*box-sizing: border-box;   /* Evita che il padding allarghi il contenitore */
+    }
+
+    
+    li > p {
+      font-size: small;
+    }
+
+    .anchor3{
+      position: sticky;
+      top: 0;
+      align-self: flex-end;
+      background-color: white;
+    }
+
+    a:link{
+      text-decoration: auto;
+    }
+
+  </style>
+</head>
+<body>
+
+<main class="contenitore-main">
+
+<div class="contenitore-img">
+  <img src="./media/miniature_pdf/Hotel S. Simon.png" alt="Locandina_ Hotel S. Simon">
+</div>
+
+<div class="contenitore-testo">
+
+<a class="anchor3" style="color:#0000EE !important;text-decoration: underline;" href="materiali_SCRITTI1.html">&#x2715;chiudi</a>
+
+<p style="font-size: small; margin-bottom: 0;"><em>Testo riportato sulla locandina per l'esposizione dell'installazione "Hotel S. Simon", presso la Galleria Vanna Casati, Bergamo<br>1984, Bergamo</em></p>
+
+<p style="text-align: center; margin-top:.8rem; margin-bottom:.8rem;"> * * * </p>
+
+<h2 style="font-weight: bold; line-height: 1;">HOTEL S. SIMON</h2>
+<h3>Il Giardino là dove secondo la favola la notte si incontrano i lanciatori di pietre.</h3>
+
+<p><em>di Domenico Pievani</em></p>
+
+<p style="margin-top: 2em;">Stavamo parlando, forse, gli raccontai che Suzuki diceva: "Prima di studiare lo Zen, un uomo è un uomo e una montagna è una montagna. Mentre si studia lo Zen, tutto è una gran confusione. Dopo aver studiato lo Zen, un uomo è un uomo e una montagna è una montagna." 
+Quando gli chiesero la differenza tra prima e dopo, rispose: 'dopo si è coi piedi leggermente staccati da terra.'"<br>
+Aggiunsi che forse noi eravamo nella situazione di mezzo.<br>
+Lui disse, ridendo: “Consolante è come un fiocco di neve in piena estate.”<br>
+Nessuno dei due stava studiando lo Zen.</p>
+
+<p>Le relazioni si ordinano secondo il grado di necessità.<br>Le relazioni si ordinano senza alcuna necessità.</p>
+
+<p>Il significato dipende dal contesto, dallo scopo, dal lavoro nel suo insieme e dai rapporti organici che uniscono le parti come le membra sono unite in un solo corpo.</p>
+
+<p>Per riconoscergli proprietà espressive, basterà viverlo e lasciarlo agire.</p>
+
+<p>Stavo seduto sotto un albero, man mano i fiori cadevano, alcuni si posavano a terra e altrì su di me, semplicemente.</p>
+
+<p>Gli istanti distanti e separati, che sono serviti a formare un oggetto, si sommano in modo misterioso. Poi tutto diventa uno.</p>
+
+<p>Ciò che conta sono le distanze, lo spazio, il silenzio tra una cosa e l'altra, L'uniformità dello spazio accresce la durata del silenzio, delle distanze.<br>
+Così, isolata nella solitudine, ogni cosa prende rilievo attraverso la solitudine e la distanza, ogni cosa che vi si trova immersa, diviene piena di significato ed ha effetto di una scelta.</p>
+
+<p>Lasciare che gli ordini si producano e si allaccino liberamente.</p>
+
+<p>Si può godere liberamente, non c‘è nulla di particolare da scoprire. L'uso diventa il suo significato e aumenta se non ci diamo la pena di metterlo troppo in uso.</p>
+
+<p>Mi disse che avrei potuto avere quello che cercavo, ma c'era bisogno di uno scambio. Avrei dovuto dare qualche cosa a qualcuno. Comunque ci si accordò per un cabaret di cannoli, possibilmente ripieni di crema, o meglio ancora per una macedonia con gelato.</p>
+
+<p>Tutto ciò non mi appartiene.</p>
+
+</div>
+</main>
+</body>
+</html>

@@ -1,1 +1,12 @@
-I'm trying to build a static web site for an artist, a friend of mine, starting fron the scratch.
+- 👋 Hi, I’m @GiacominoG
+- 👀 I’m interested in HTLM,CSS JAVA
+- 🌱 I’m currently learning HTLM,CSS JAVA
+- 💞️ I’m looking to collaborate on ...
+- 📫 How to reach me ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+
+<!---
+GiacominoG/GiacominoG is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->

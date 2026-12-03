@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+  <title>Hotel Saint Simon</title>
+  <!-- <link rel="stylesheet" href="./css/styles.css" type="text/css" /> -->
+  <style>
+    /* 1. Sfondo per tutta la pagina (crea il colore delle bande laterali) */
+    body {
+      background-color: silver;/* Colore delle bande laterali (es. azzurrino: #e0e7ff) */
+      margin: 0;                 /* Rimuove i margini predefiniti del browser */
+      font-family: sans-serif;
+    }
+    /* 1. Wrapper per ancorargli l'anchor in position absolute */
+    .wrapper-esterno {
+      position: relative;
+    }
+
+    /* 2. Colonna centrale che contiene tutto */
+    .contenitore-main {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background-color: #ffffff; /* Sfondo bianco dietro al testo */
+    /*   max-width: 800px;          Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */
+      width: 100%;
+      padding: 1rem; /* spazio interno su tutti i lati */
+      box-sizing: border-box; /* include padding e bordi nella larghezza/altezza */      
+
+
+     .contenitore-main img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    
+    .contenitore-testo {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      /*justify-content: center;*/
+      overflow: auto; /* Permette lo scroll solo sul testo se è molto lungo */
+      overflow-wrap: anywhere; /* o break-word */
+      /*background-color: #ffffff; /* Sfondo bianco dietro al testo */
+      /*max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */      
+      padding: 0 1.8rem;  /* Spazio interno tra il testo e il bordo del contenitore */*/
+      /*min-height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */*/
+      /*box-sizing: border-box;   /* Evita che il padding allarghi il contenitore */
+    }
+
+    
+    li > p {
+      font-size: small;
+    }
+
+    .anchor3{
+      position: sticky;
+      top: 0;
+/*    margin-top: -10px;
+      margin-right: -90px;*/
+      align-self: flex-end;
+      background-color: white;
+    }
+
+    a:link{
+      text-decoration: auto;
+    }
+
+  </style>
+</head>
+<body>
+
+<main class="contenitore-main">
+  <img src="./media/miniature_pdf/interno1.png">
+  <img src="./media/miniature_pdf/interno2.png">
+</main>
+
+</body>
+</html>

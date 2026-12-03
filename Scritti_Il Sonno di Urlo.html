@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+  <title>Il Sonno di Urlo</title>
+  <!-- <link rel="stylesheet" href="./css/styles.css" type="text/css" /> -->
+  <style>
+    /* 1. Sfondo per tutta la pagina (crea il colore delle bande laterali) */
+    body {
+      background-color: silver;/* Colore delle bande laterali (es. azzurrino: #e0e7ff) */
+      margin: 0;                 /* Rimuove i margini predefiniti del browser */
+      font-family: sans-serif;
+    }
+
+    /* 2. Colonna centrale che contiene tutto */
+    .contenitore-main {
+      display: flex;
+      position: relative;
+      gap: 1rem;
+      background-color: #ffffff; /* Sfondo bianco dietro al testo */
+      max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */
+      height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */
+      width: 100%;
+      padding: .8rem; /* spazio interno su tutti i lati */
+      box-sizing: border-box; /* include padding e bordi nella larghezza/altezza */      
+
+    .contenitore-img  {
+      flex: none;
+      height: 100%;
+    }
+
+     .contenitore-img img {
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    
+    .contenitore-testo {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      /*justify-content: center;*/
+      overflow: auto; /* Permette lo scroll solo sul testo se è molto lungo */
+      overflow-wrap: anywhere; /* o break-word */
+      /*background-color: #ffffff; /* Sfondo bianco dietro al testo */
+      /*max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
+      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */      
+      padding: 0 1.8rem;  /* Spazio interno tra il testo e il bordo del contenitore */*/
+      /*min-height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */*/
+      /*box-sizing: border-box;   /* Evita che il padding allarghi il contenitore */*/
+    }
+
+    
+    li > p {
+      font-size: small;
+    }
+
+    .anchor3{
+      position: sticky;
+      top: 0;
+      align-self: flex-end;
+      background-color: white;
+    }
+
+    a:link{
+      text-decoration: auto;
+    }
+
+  </style>
+</head>
+<body>
+<main class="contenitore-main">
+
+<div class="contenitore-img">
+  <img src="./media/miniature_pdf/Il Sonno di Urlo.png" alt="Il Sonno di Urlo_fullsize">
+</div>
+
+<div class="contenitore-testo">
+
+<a class="anchor3" style="color:#0000EE !important;text-decoration: underline;" href="materiali_SCRITTI1.html">&#x2715;chiudi</a>
+
+<p style="font-size: small; margin-bottom: 0;"><em>Trascrizione del testo riportato sulla locandina per l'eposizione dell'installazione "Il Sonno di Urlo"<br>1981, Bergamo</em></p>
+
+<p style="text-align: center; margin-top:.8rem; margin-bottom:.8rem;"> * * * </p>
+
+<h2 style="font-weight: bold; line-height: 1;">il Sonno di Urlo</h2>
+
+<p><em>di Domenico Pievani</em></p>
+
+<!-- <p>&nbsp;</p> -->
+
+
+
+<p style="margin-top: 2em;">...Il teatro snaturato in cui la morte non può interiorizzarsi contemplarsi o rispecchiarsi è il teatro morto della morte ...</p>
+
+<p>...Per un impedimento del tragico si esclude qualsiasi purificazione qualsiasi catarsi...</p>
+
+<p>...Morte asimbolica al di fuori della religione al di fuori del rituale...</p>
+
+<p>Non e un vivere facendo atti per esprimere ma una serie di atti vivi</p>
+
+<p>ogni atto vivo e come un anello che si può congiungere ad altri e ne può scaturire un montaggio ma può rimanere anche solo separato.</p>
+
+<p>L'importante è quello che non c'è e il fatto che ci sia è indispensabile.</p>
+
+<p>Senz'altro i pettinatori di lane non sono ancora arrivati a capo del filo della matassa.</p>
+
+<p>Ogni cacciatore rischia dessere preso nella sua propria trappola e non e mai baciato sulla bocca dalla lepre.</p>
+
+</div>
+</main>
+</body>
+</html>

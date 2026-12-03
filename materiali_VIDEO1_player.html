@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+  <title>DOMENICO PIEVANI</title>
+  <link rel="stylesheet" href="./css/styles1-eventi1.css" type="text/css" />
+  <link rel="stylesheet" href="lib/FlexSlider-version-2.2/flexslider-original.css" type="text/css" />
+    <style>
+    /* Stile della miniatura cliccabile */
+    .miniatura-video {
+      width: 280px;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .miniatura-video:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    /* Stile della finestra pop-up (modale) */
+    dialog {
+      border: none;
+      border-radius: 12px;
+      padding: 0;
+      background: #000;
+      max-width: 800px;
+      width: 90%;
+      max-height: 90vh;
+      /* Evita che il video superi l'altezza dello schermo */ 
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      /* Forza il posizionamento fisso al centro della finestra */
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
+      /* Rimuove eventuali margini ereditati dal browser o da altri CSS */
+    }
+
+    /* Sfondo scuro dietro il pop-up */
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    /* Pulsante di chiusura */
+    .chiudi-popup {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      z-index: 10;
+    }
+    .chiudi-popup:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Adattamento del video al pop-up */
+    video {
+      width: 100%;
+      display: block;
+    }
+  </style>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+  <script src="lib/FlexSlider-version-2.2/jquery.flexslider.js"></script>
+  <script type="text/javascript" charset="utf-8">
+  $(window).load(function() {
+  $('.flexslider').flexslider();
+  });
+  </script>
+</head>
+
+<body>
+ <div class="main-container">
+ <div class="header">
+  <a class="anchor" href="./index.html"><h4 class="logo">< HOME</h4></a>  
+  <div class="domenico"><a id="hover" href="./index.html"target="_blank">DOMENICO PIEVANI</a></div>
+   
+    <div class="menu">
+      <a href="./Domenico.html"target="_blank">portfolio
+          &amp; curriculum<span id="no-hover"> | </span></a><a href="./materiali_SCRITTI1.html" id="selected" target="_blank">materiali<span id="no-hover"> | </span></a><a id="a-menu" href="./7-Il Consiglio dell'Arte.html"
+id="selected" target="_blank">eventi</a></div>
+    </div>
+
+
+    <div class="contenitore_text7">
+
+     <div class="nav_sin">
+       <a href="./materiali_SCRITTI1.html" target="_blank">Scritti</a>
+       <a id="selected" class="video" target="_blank">Video</a>
+       <a href="./materiali_PUBBLICAZIONI1.html" class="pubblicazioni" target="_blank">Pubblicazioni</a>
+       <a href="./materiali_INFO1.html" class="info" target="_blank">info</a>
+    </div>
+
+  <div class="containerVIDEO">
+
+
+  <div class="rows4">
+  <div class=contenitore_img>
+  <!-- 2. Finestra Pop-up nascosta di default -->
+  <dialog id="videoModal">
+    <button class="chiudi-popup" id="chiudiVideo" title="Chiudi">&times;</button>
+    <video id="lettoreVideo" controls>
+      <source src="./media/video/Officina della Scultura VI Edizione 2023 - Domenico Pievani.mp4">
+      Il tuo browser non supporta il tag video.
+    </video>
+  </dialog>
+  <img  class="miniatura-video" src="./media/miniature_pdf/Officina della Scultura VI Edizione 2023 - Domenico Pievani-6.jpg" alt="Anteprima Video 1" data-video="./media/video/Officina della Scultura VI Edizione 2023 - Domenico Pievani.mp4"></div>
+  <div class="contenitore_text5"><p class="didascalia"><b>Officina della Scultura VI Edizione 2023</b><br>Presentazione dell'opera di Domenico Pievani<br>Fondazione Piero Cattaneo<br>Bergamo</p></div>
+  </div>
+
+  <div class="rows4">
+  <div class=contenitore_img>
+  <!-- 2. Finestra Pop-up nascosta di default -->
+  <dialog id="videoModal">
+    <button class="chiudi-popup" id="chiudiVideo" title="Chiudi">&times;</button>
+    <video id="lettoreVideo" controls>
+      <source src="./media/video/Z - Natalie Sandtorv c⧸o Domenico Pievani.mp4">
+      Il tuo browser non supporta il tag video.
+    </video>
+  </dialog>
+  <img  class="miniatura-video" src="./media/miniature_pdf/Z - Natalie Sandtorv c⧸o Domenico Pievani-2.jpg" alt="Anteprima Video 3" data-video="./media/video/Z - Natalie Sandtorv c⧸o Domenico Pievani.mp4"></div>
+  <div class="contenitore_text5"><p class="didascalia"><b>Natalie Sandtorv c/o Domenico Pievani</b><br>Invisible Show<br>Performance musicale<br>Bergamo - 8 ottobre 2023</p></div>
+  </div>
+
+  <div class="rows4">
+  <div class=contenitore_img>
+  <!-- 2. Finestra Pop-up nascosta di default -->
+  <dialog id="videoModal">
+    <button class="chiudi-popup" id="chiudiVideo" title="Chiudi">&times;</button>
+    <video id="lettoreVideo" controls>
+      <source src="./media/video/TerreEmerse.mp4">
+      Il tuo browser non supporta il tag video.
+    </video>
+  </dialog>
+  <img  class="miniatura-video" src="./media/miniature_pdf/TerreEmerse.png" alt="Anteprima Video 4" data-video="./media/video/TerreEmerse.mp4"></div>
+  <div class="contenitore_text5"><p class="didascalia"><b>Domenico Pievani</b><br>Terre Emerse<br>Esposizione Ecole Des Arts de Braine L'Alleud - 2011<br>Video Realizzato da Louise Herlemont<br>Courtesy Luise Herlemont e Archivio Domenico Pievani</p></div>
+  </div>
+
+  <div class="rows4">
+  <div class=contenitore_img>
+  <!-- 2. Finestra Pop-up nascosta di default -->
+  <dialog id="videoModal">
+    <button class="chiudi-popup" id="chiudiVideo" title="Chiudi">&times;</button>
+    <video id="lettoreVideo" controls>
+      <source src="./media/video/APerditadOcchio.mp4">
+      Il tuo browser non supporta il tag video.
+    </video>
+  </dialog>
+  <img  class="miniatura-video" src="./media/miniature_pdf/APerditadOcchio.png" alt="Anteprima Video 5" data-video="./media/video/APerditadOcchio.mp4"></div>
+  <div class="contenitore_text5"><p class="didascalia"><b>Domenico Pievani</b><br>A Perdita d'occhio o tra il volare e il costruire<br>Esposizione Beffroi de Tournai (B) - 2015<br>Video Realizzato da Louise Herlemont<br>Courtesy Luise Herlemont e Archivio Domenico Pievani</p></div>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- 3. Logica JavaScript -->
+  <!-- 3. JavaScript dinamico -->
+  <script>
+    const miniature = document.querySelectorAll('.miniatura-video');
+    const modal = document.getElementById('videoModal');
+    const btnChiudi = document.getElementById('chiudiVideo');
+    const video = document.getElementById('lettoreVideo');
+
+    // Assegna l'evento click a OGNI miniatura trovata
+    miniature.forEach(miniatura => {
+      miniatura.addEventListener('click', () => {
+        // Legge il percorso dal data-video della miniatura cliccata
+        const sorgenteVideo = miniatura.getAttribute('data-video');
+        
+        // Inserisce il video nel lettore, apre il pop-up e avvia
+        video.src = sorgenteVideo;
+        modal.showModal();
+        video.play();
+      });
+    });
+
+    // Funzione per chiudere, fermare e svuotare il lettore
+    function chiudiEStoppa() {
+      video.pause();
+      video.removeAttribute('src'); // Svuota la sorgente per liberare memoria
+      video.load();
+      modal.close();
+    }
+
+    btnChiudi.addEventListener('click', chiudiEStoppa);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        chiudiEStoppa();
+      }
+    });
+
+    modal.addEventListener('close', chiudiEStoppa);
+  </script>
+
+</body>
+</html>
