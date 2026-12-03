@@ -540,6 +540,21 @@ a > .picture > .miniatura-eventi:hover {
     position: unset;
   }
 
+
+  .containerSCRITTI .rows4 {
+    display: block;
+  }
+
+  .containerSCRITTI .contenitore_text5 {
+    margin-left: 0;
+  }
+
+  .containerSCRITTI .didascalia {
+    margin-top: 0.8rem;
+    margin-left: 0;
+    padding: 0;
+  }
+
   .containerVIDEO .rows4 {
     display: block;
   }
