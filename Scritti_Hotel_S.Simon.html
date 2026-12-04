@@ -4,85 +4,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
   <title>Hotel Saint Simon</title>
   <!-- <link rel="stylesheet" href="./css/styles.css" type="text/css" /> -->
-  <style>
-    /* 1. Sfondo per tutta la pagina (crea il colore delle bande laterali) */
+    <style>
     body {
-      background-color: silver;/* Colore delle bande laterali (es. azzurrino: #e0e7ff) */
-      margin: 0;                 /* Rimuove i margini predefiniti del browser */
+      background-color: silver;
+      margin: 0;
       font-family: sans-serif;
     }
-    /* 1A. Wrapper per ancorargli l'anchor in position absolute */
-    .wrapper-esterno {
-      position: relative;
-    }
 
-    /* 2. Colonna centrale che contiene tutto */
     .contenitore-main {
       display: flex;
-      gap: 1rem;
-      background-color: #ffffff; /* Sfondo bianco dietro al testo */
-      max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
-      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */
-      height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */
+      background-color: #ffffff;
+      max-width: 800px;
+      margin: 0 auto;
+      height: 100vh;
       width: 100%;
-      padding: .8rem; /* spazio interno su tutti i lati */
-      box-sizing: border-box; /* include padding e bordi nella larghezza/altezza */      
-
-    .contenitore-img  {
-      flex: none;
-      height: 100%;
-      padding: 2rem;
+      padding: .8rem;
+      box-sizing: border-box;
     }
 
-     .contenitore-img img {
+    .contenitore-img {
+      height: 100%;
+      margin-bottom: 2rem;
+    }
+
+    .contenitore-img img {
       height: 100%;
       object-fit: cover;
       display: block;
     }
-    
+
     .contenitore-testo {
       flex: 1;
       display: flex;
       flex-direction: column;
-      /*justify-content: center;*/
-      overflow: auto; /* Permette lo scroll solo sul testo se è molto lungo */
-      overflow-wrap: anywhere; /* o break-word */
-      /*background-color: #ffffff; /* Sfondo bianco dietro al testo */
-      /*max-width: 800px;          /* Larghezza massima del testo: più è stretta, più grandi sono le bande */
-      margin: 0 auto;            /* Centra il blocco lasciando spazio vuoto a destra e sinistra */      
-      padding: 0 1.8rem;  /* Spazio interno tra il testo e il bordo del contenitore */*/
-      /*min-height: 100vh;         /* Fa sì che la colonna centrale arrivi fino in fondo allo schermo */*/
-      /*box-sizing: border-box;   /* Evita che il padding allarghi il contenitore */
+      overflow: auto;
+      overflow-wrap: anywhere;
+      padding: 0 1.8rem;
     }
 
-    
-    li > p {
-      font-size: small;
-    }
-
-    .anchor3{
+    .anchor3 {
       position: sticky;
       top: 0;
       align-self: flex-end;
       background-color: white;
     }
 
-    a:link{
-      text-decoration: auto;
-    }
-
     @media screen and (max-width: 700px) {
-      
-      .contenitore-testo{
-        padding: 0;
-      }
-
-      .anchor3{
-        margin-right: 0;
-        background-color: white;
+      .contenitore-testo {
+        padding: 10px;
       }
     }
-
   </style>
 </head>
 <body>
